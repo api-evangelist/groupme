@@ -72,19 +72,21 @@ GroupMe is a group messaging application, owned by Microsoft, that lets people c
 
 Everything profiled for GroupMe is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/groupme/](https://apis.io/providers/groupme/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [GroupMe API v3](https://apis.io/apis/groupme/groupme-api-v3/) — REST + JSON API for GroupMe groups, memberships, messages, chats, likes, blocks, users, and bots, plus a Bayeux push service and bot webhook callbacks.
+- [GroupMe API](https://apis.io/apis/groupme/groupme-api/) — GroupMe API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-09); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Groupme Push Webhooks](https://apis.io/asyncapis/groupme/groupme-push-webhooks/)
+- [Groupme Webhooks](https://apis.io/asyncapis/groupme/groupme-webhooks/)
 
 #### MCP servers (1)
 
@@ -92,12 +94,35 @@ Model Context Protocol servers that expose the API to agents.
 
 - [groupme](https://apis.io/servers/groupme/groupme/)
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetGroupsIdResponse](https://apis.io/schemas/groupme/groupme-get-groups-id-response/)
+- [GetGroupsResponse](https://apis.io/schemas/groupme/groupme-get-groups-response/)
+- [PostBotsPostResponse](https://apis.io/schemas/groupme/groupme-post-bots-post-response/)
+- [PostGroupsGroupidMessagesRequest](https://apis.io/schemas/groupme/groupme-post-groups-groupid-messages-request/)
+- [PostGroupsGroupidMessagesResponse](https://apis.io/schemas/groupme/groupme-post-groups-groupid-messages-response/)
+- [PostUsersUpdateRequest](https://apis.io/schemas/groupme/groupme-post-users-update-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Groupme Context](https://apis.io/jsonld/groupme/groupme-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GroupMe API Rules](https://apis.io/rules/groupme/groupme-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Groupme Authentication](https://apis.io/security/groupme/groupme-authentication/)
-- [Groupme Domain Security](https://apis.io/security/groupme/groupme-domain-security/)
+- [GroupMe Authentication](https://apis.io/security/groupme/groupme-authentication/)
+- [GroupMe Domain Security](https://apis.io/security/groupme/groupme-domain-security/)
 
 ## Where to find this API
 
@@ -108,24 +133,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://dev.groupme.com/tutorials/oauth)
 - [API reference](https://dev.groupme.com/docs/v3)
 - [Sign up](https://web.groupme.com)
+- [Support](https://groupme.com/help)
 - [Blog](https://groupme.com/updates)
 - [Terms of service](https://groupme.com/en-US/terms)
 - [Privacy policy](https://groupme.com/privacy)
+- [GitHub](https://github.com/groupme)
+- [Status](https://status.groupme.com/)
 
 ## API Evangelist rating
 
-**Kin Score 34.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 39.0 |
 | Contract governance | 4.5 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 25.9** — agent-aware
+**Agent readiness 25.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -138,7 +166,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -148,8 +176,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/groupme/](https://apis.io/providers/groupme/).
 
